@@ -1,0 +1,8 @@
+{
+  "origin_host": "10.200.253.74",
+  "origin_port": 8000,
+  "proxy_port": 9000,
+  "cache_ttl": 60,
+  "idle_timeout": 10,
+  "origin_timeout": 5
+}
