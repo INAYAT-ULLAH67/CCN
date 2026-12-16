@@ -10,7 +10,7 @@ The repo is a working log of what I've built and studied in networking: socket p
 |---|---|---|
 | [`OFP-Caching-Proxy/`](./OFP-Caching-Proxy) | Term project: a custom protocol (OFP) with an origin server, caching proxy and client | Complete |
 | `labs/` | Weekly lab work | Coming soon |
-| `assignments/` | Course assignments | Coming soon |
+
 
 ## Term Project: OFP Caching Proxy
 
